@@ -1,0 +1,54 @@
+# Local harness
+.knowledge
+.cursor
+.cursor/
+/AGENTS.md
+/PROJECT.md
+.cursorignore
+.opencode
+.opencode/
+/CONTEXT.md
+/wiki
+/raw
+/_templates
+
+# Local project docs
+/INTENT.md
+/ADR.md
+/ROADMAP.md
+/PLAN.md
+/LESSON_AND_LEARN.md
+/GLOSSARY.md
+/INTENT_*.md
+/PLAN_*.md
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+.git-credentials
+.netrc
+credentials.json
+
+# Transfer artifacts: publish through GitHub Releases
+/work/
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+*.whl
+*.part[0-9][0-9][0-9]
+
+# Local environments
+.venv/
+venv/
+__pycache__/
+node_modules/
+.DS_Store
+Thumbs.db
